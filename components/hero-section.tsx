@@ -81,7 +81,7 @@ export function HeroSection() {
                 <Crown className="w-4 h-4 text-emerald-600" />
                 <span className="text-sm font-bold text-emerald-600 uppercase tracking-wider">Certified FIDE Coaching</span>
               </div>
-              <h1 className="text-5xl sm:text-7xl lg:text-4xl font-black text-slate-900 tracking-tighter leading-none">
+              <h1 className="text-fxl sm:text-4xl lg:text-3xl font-black text-slate-900 tracking-tighter leading-none">
                 TELANGANA CHESS {" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 animate-gradient">SCHOOL</span>
               </h1>

@@ -121,7 +121,7 @@ export function DemoBookingCTA() {
             </div>
 
             <div className="relative z-10">
-                <h3 className="text-3xl md:text-5xl font-black text-slate-900 mb-16 tracking-tighter text-center">
+                <h3 className="text-3xl md:text-4xl font-black text-slate-900 mb-16 tracking-tighter text-center">
                     DEMO <span className="text-blue-600 italic">PHASES</span>
                 </h3>
 
