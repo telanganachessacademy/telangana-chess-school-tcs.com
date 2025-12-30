@@ -17,7 +17,7 @@ export function Header() {
     { name: "Home", href: "/" },
     {
       name: "ONLINE COACHING",
-      href: "https://coaching.telanganachessacademy.com/",
+      href: "https://svc-ui-7.netlify.app/app",
       isExternal: true,
     },
     {
