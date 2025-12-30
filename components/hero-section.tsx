@@ -79,7 +79,7 @@ export function HeroSection() {
             <div className="space-y-4">
               <div className="inline-flex items-center gap-2 bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100 animate-bounce-slow">
                 <Crown className="w-4 h-4 text-emerald-600" />
-                <span className="text-sm font-bold text-emerald-600 uppercase tracking-wider">Certified FIDE Coaching</span>
+                <span className="text-sm font-bold text-emerald-600 uppercase tracking-wider">Whatsapp +91 98 64 64 64 81</span>
               </div>
               <h1 className="text-fxl sm:text-4xl lg:text-3xl font-black text-slate-900 tracking-tighter leading-none">
                 TELANGANA CHESS {" "}
@@ -107,7 +107,7 @@ export function HeroSection() {
                 size="lg"
                 className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:from-blue-700 hover:via-purple-700 hover:to-pink-700 text-white font-bold h-16 px-8 rounded-2xl shadow-2xl transition-all duration-300 text-lg group animate-pulse-glow w-full sm:w-auto"
               >
-                <a href="https://coaching.telanganachessacademy.com/login" target="_blank">
+                <a href="https://svc-ui-7.netlify.app/app" target="_blank">
                   <Users className="w-5 h-5 mr-2" />
                   ONLINE COACHING
                   <ChevronRight className="w-5 h-5 group-hover:translate-x-2 transition-transform" />
