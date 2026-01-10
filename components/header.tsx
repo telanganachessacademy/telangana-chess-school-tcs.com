@@ -22,7 +22,7 @@ export function Header() {
     },
     {
       name: "Events",
-      href: "https://telanganachessacademy.com/tournaments",
+      href: "https://www.telanganachessacademy.com/events",
       isExternal: true,
     },
     { name: "Coaches", href: "/coaches" },
