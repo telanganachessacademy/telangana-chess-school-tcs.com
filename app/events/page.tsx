@@ -33,7 +33,7 @@ export default function EventsPage() {
     {
       id: 1,
       title: "State Championship 2024",
-      category: "tournament",
+      category: "Tournament",
       date: "2024-03-15",
       time: "09:00 AM",
       location: "Hyderabad Convention Center",
