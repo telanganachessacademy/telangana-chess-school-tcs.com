@@ -52,7 +52,7 @@ export function HeroSection() {
     {
       href: "https://meet.google.com/aoq-xcnz-mwx",
       icon: Bell,
-      label: "NARESH NAIK",
+      label: "COACH NARESH",
       bg: "from-orange-500 to-red-600",
     },
   ];
