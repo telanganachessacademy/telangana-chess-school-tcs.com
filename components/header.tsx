@@ -16,8 +16,8 @@ export function Header() {
   const navItems: NavItem[] = [
     { name: "Home", href: "/" },
     {
-      name: "ONLINE COACHING",
-      href: "https://svc-ui-7.netlify.app/app",
+      name: "CLASSROOM",
+      href: "https://app.chesslang.com",
       isExternal: true,
     },
     {
