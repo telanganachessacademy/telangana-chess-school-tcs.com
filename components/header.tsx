@@ -16,7 +16,7 @@ export function Header() {
   const navItems: NavItem[] = [
     { name: "Home", href: "/" },
     {
-      name: "CLASSROOMM",
+      name: "CLASSROOM",
       href: "https://app.chesslang.com",
       isExternal: true,
     },
