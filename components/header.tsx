@@ -61,7 +61,7 @@ export function Header() {
           <Link href="/" className="flex items-center gap-3 shrink-0">
             <div className=" flex items-center justify-center">
               <Image
-                src="/logo.ico"
+                src="/logo.jpeg"
                 alt="TCS Logo"
                 width={40}
                 height={40}
