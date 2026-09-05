@@ -21,14 +21,14 @@ export function Header() {
       isExternal: true,
     },
     {
-      name: "Events",
+      name: "EVENTS",
       href: "https://www.telanganachessacademy.com/events",
       isExternal: true,
     },
-    { name: "Coaches", href: "/coaches" },
-    { name: "Gallery", href: "/gallery" },
-    { name: "Blogs", href: "/blogs" },
-    { name: "Contact", href: "/contact" },
+    { name: "COACHES", href: "/coaches" },
+    { name: "GALLERY", href: "/gallery" },
+    { name: "BLOCK", href: "/blogs" },
+    { name: "CONTACT", href: "/contact" },
   ];
 
   return (
