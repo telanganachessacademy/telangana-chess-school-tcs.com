@@ -28,7 +28,8 @@ import {
   Globe,
   ShieldCheck,
   Crown,
-  Loader2
+  Loader2,
+  Zap
 } from "lucide-react";
 
 export default function ContactPage() {
