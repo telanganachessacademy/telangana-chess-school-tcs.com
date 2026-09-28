@@ -38,15 +38,15 @@ export function HeroSection() {
       bg: "from-purple-500 to-fuchsia-600",
     },
     {
-      href: "https://meet.google.com/mwk-zhcq-fts",
+      href: "https://meet.google.com/azx-brjh-ccv",
       icon: Sparkles,
-      label: "BCA MEETING",
+      label: "HCI MEETING",
       bg: "from-emerald-500 to-teal-600",
     },
     {
-      href: "https://meet.google.com/azx-brjh-ccv",
+      href: "https://meet.google.com/mwk-zhcq-fts",
       icon: Bell,
-      label: "HCI MEETING",
+      label: "BCA MEETING",
       bg: "from-green-500 to-lime-600",
     },
     {
