@@ -32,7 +32,7 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "State Championship 2024",
+      title: "State Chess Championship 2024",
       category: "Tournament",
       date: "2024-03-15",
       time: "09:00 AM",
